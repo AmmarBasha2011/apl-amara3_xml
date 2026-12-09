@@ -1,20 +1,20 @@
 {
-  "name": "amara3_xml",
-  "package": "amara3.xml",
-  "version": "1.0.0",
-  "title": "مكتبة amara3_xml — مكتبة amara3 للغة APL للغة APL",
-  "description": "مكتبة amara3 للغة APL. كلمات عربية للغة APL تلف حزمة amara3.",
-  "entry": "amara3_xml_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "amara3.xml"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "amara3_xml"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-amara3_xml"
+ "name": "amara3_xml",
+ "package": "amara3.xml",
+ "version": "1.0.0",
+ "title": "مكتبة amara3_xml للغة APL",
+ "description": "مكتبة amara3 للغة APL. كلمات عربية للغة APL تلف حزمة amara3.",
+ "entry": "amara3_xml_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "amara3.xml"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "amara3_xml"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-amara3_xml"
 }
